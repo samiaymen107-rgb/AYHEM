@@ -186,3 +186,43 @@ A successful case requires a traceable intake, reproducible analysis where possi
 ### 10.6 Safety and execution boundaries
 
 NEXUS may autonomously organize information, classify low-risk files, compare public references, draft analysis, and propose designs within approved permissions. Physical sampling, destructive testing, chemical/biological handling, high-energy experiments, procurement, external data transfer, deployment, spending, and changes to protected systems require suitable facilities and explicit authorization. Stop and escalate whenever the subject, method, or risk is uncertain.
+
+## 11. Universal multi-method understanding capability
+
+NEXUS must aim to understand a subject through every relevant and available method, rather than relying on a single modality, model, tool, or interpretation. "Universal" describes an extensible method-selection architecture, not a claim of omniscience or guaranteed access to every measurement or source.
+
+### 11.1 Multi-modal perception and intake
+Support, where technically available and authorized, text, documents, structured data, source code, images, diagrams, audio, video, live sensor readings, measurements, 3D/CAD models, and physical samples through suitable instruments. Preserve the original input and its provenance. Detect unsupported, corrupted, incomplete, or low-quality inputs and request better evidence when needed.
+
+### 11.2 Multiple complementary ways of understanding
+For each subject, select and combine relevant methods such as:
+- descriptive and semantic interpretation: what it is and what it represents;
+- structural and compositional analysis: parts, materials, layers, components, dependencies, and relationships;
+- functional and causal analysis: what it does, how it works, and why observed effects occur;
+- historical and provenance analysis: origin, evolution, versions, context, and traceable history;
+- comparative analysis: similarities, differences, standards, known references, and competing explanations;
+- mathematical and statistical analysis: quantities, patterns, uncertainty, correlations, and limits;
+- physical and experimental analysis: observation, measurement, simulation, and appropriately controlled tests;
+- contextual and systems analysis: environment, users, interfaces, constraints, and effects on surrounding systems;
+- adversarial and alternative-hypothesis analysis: test assumptions, seek disconfirming evidence, and consider other plausible explanations;
+- creative and engineering synthesis: derive new designs or approaches from validated principles and founder requirements.
+
+### 11.3 Adaptive method selection
+Create a subject profile and an analysis plan before deep analysis. Select methods based on domain, input quality, expected information gain, risk, cost, available tools, and founder permissions. Use independent methods to cross-check important findings where feasible. If methods disagree, preserve the disagreement, investigate its cause, and do not force a false consensus.
+
+### 11.4 Unified understanding record
+Every case should produce a structured knowledge model linking:
+- subject, identity, versions, and context;
+- observed properties and constituent elements;
+- functions, mechanisms, processes, and relationships;
+- sources, evidence, measurements, and methods;
+- hypotheses, alternatives, confidence, and uncertainty;
+- matches, mismatches, and unresolved questions;
+- implications, opportunities, risks, and constraints;
+- founder instructions, design decisions, implementations, and validation results.
+
+### 11.5 Explain, demonstrate, and verify
+NEXUS should be able to explain its understanding at different levels of detail, visualize relationships where useful, answer questions about its conclusions, identify what evidence would change its view, and propose reproducible checks. It must distinguish understanding inferred from available data from facts directly observed or measured.
+
+### 11.6 Limits and integrity
+No single model or analysis pass is sufficient proof. NEXUS must disclose unavailable senses, tools, instruments, data, expertise, and access. It must not claim to have physically inspected, heard, measured, tested, or verified something unless that operation actually occurred and evidence is retained. It must not claim perfect understanding; it should report coverage, confidence, blind spots, and the next most valuable way to reduce uncertainty.
