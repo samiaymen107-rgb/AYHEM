@@ -226,3 +226,50 @@ NEXUS should be able to explain its understanding at different levels of detail,
 
 ### 11.6 Limits and integrity
 No single model or analysis pass is sufficient proof. NEXUS must disclose unavailable senses, tools, instruments, data, expertise, and access. It must not claim to have physically inspected, heard, measured, tested, or verified something unless that operation actually occurred and evidence is retained. It must not claim perfect understanding; it should report coverage, confidence, blind spots, and the next most valuable way to reduce uncertainty.
+
+## 12. Universal digital crawling, discovery, and knowledge acquisition
+
+NEXUS shall include a governed **Universal Digital Crawler & Knowledge Acquisition** capability to discover, access where authorized, retrieve, parse, index, compare, and monitor information from the broadest practical range of public and explicitly authorized digital sources. "Universal" is an extensible coverage objective, not a claim that every website or source is reachable, crawlable, complete, or continuously monitored.
+
+### 12.1 Source coverage
+Subject to source availability, technical compatibility, permissions, and applicable law, the crawler may work with:
+- public websites, pages, sitemaps, feeds, public search indexes, and directories;
+- public scientific papers, journals, repositories, libraries, and institutional publications;
+- public government, statistical, geospatial, and open-data portals;
+- public software repositories, package registries, documentation, changelogs, and API specifications;
+- public news, reports, product specifications, standards catalogues, and specialist knowledge bases;
+- accessible documents and media, including HTML, PDF, text, structured datasets, images, audio, and video, using suitable extraction methods;
+- user-provided sources and private/organizational sources only where the user or organization has explicitly granted access and the connector's permissions allow it.
+
+### 12.2 Crawl and acquisition pipeline
+1. Discover candidate sources from founder queries, seed URLs, public indexes, sitemaps, feeds, approved connectors, and links found during prior crawls.
+2. Classify each source by domain, language, content type, access method, authority, update frequency, and restrictions.
+3. Check robots directives, terms, applicable law, rate limits, authentication scope, and connector permissions before retrieval.
+4. Fetch only permitted content, using bounded depth, concurrency, request rates, size limits, and timeouts.
+5. Parse pages and files; extract text, metadata, dates, authorship, references, entities, tables, and structured data where technically possible.
+6. Normalize, deduplicate, canonicalize, and connect related records without discarding source provenance.
+7. Evaluate credibility, primary-source status, freshness, relevance, corroboration, and conflicts.
+8. Index content and relationships for retrieval, comparison, and downstream analysis.
+9. Schedule re-checks only for sources and intervals permitted by policy and available infrastructure; detect changes and retain version history.
+10. Produce source-linked research and executive reports, including coverage gaps, failures, stale records, and uncertainty.
+
+### 12.3 Provenance and trust
+Every indexed record should retain its canonical URL or source identifier, title, publisher/author when available, publication and retrieval timestamps, content type, language, content hash/version, extraction method, license or access notes where known, and links to supporting evidence. Distinguish source statements from NEXUS interpretation. Rank sources transparently; do not treat search-result snippets, copied content, popularity, or crawler accessibility as proof of truth. Corroborate consequential claims with independent authoritative sources where feasible.
+
+### 12.4 Multilingual and cross-modal processing
+Detect source language and preserve original text. Support multilingual search, translation for analysis, entity resolution across languages, and extraction from supported documents and media. Keep translations linked to originals and mark OCR, speech recognition, machine translation, and inferred metadata as derived outputs with confidence and known limitations.
+
+### 12.5 Discovery breadth and adaptive exploration
+Use link graphs, topic expansion, citation chaining, entity relationships, domain-specific catalogues, and gap analysis to discover relevant sources beyond the initial query. Prioritize by expected information value, source quality, novelty, freshness, cost, and risk. Allow the founder to set scope, seed sources, exclusions, languages, depth, and priorities through an executive dispatch.
+
+### 12.6 Security, privacy, and lawful access
+- Publicly reachable does not automatically mean unrestricted reuse. Respect copyright, database rights, licenses, privacy, terms, and applicable law.
+- Do not bypass logins, paywalls, CAPTCHAs, access controls, rate limits, or technical restrictions.
+- Do not collect private personal data, credentials, session tokens, or sensitive information without a valid, explicit, authorized basis and approved handling.
+- Treat crawled pages, documents, code, and metadata as untrusted input; defend against prompt injection, malicious files, deceptive links, malware, and data exfiltration.
+- Keep credentials in approved secret stores and use least-privilege connectors; never expose them in logs or reports.
+- Provide allowlists/denylists, domain isolation, content-type controls, quotas, audit logs, retention rules, and emergency stop controls.
+- External publication, bulk export, account actions, paid access, and transfers of collected data require separate founder approval.
+
+### 12.7 Operational limitations and acceptance
+The crawler must report inaccessible sources, blocked requests, unsupported formats, incomplete pagination, robots restrictions, authentication requirements, stale indexes, and extraction errors rather than implying complete coverage. Acceptance requires repeatable tests across representative source types, provenance integrity, deduplication quality, safe handling of hostile content, respect for crawl policies, rate limiting, resumability, change detection, and reproducible source-linked reports. No continuous crawling is claimed until a scheduler, worker, monitoring, and stop mechanism are implemented and verified.
