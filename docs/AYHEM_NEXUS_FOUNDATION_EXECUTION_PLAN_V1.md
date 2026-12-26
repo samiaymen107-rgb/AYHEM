@@ -88,3 +88,39 @@ These observations are a starting inventory, not a complete code audit. Re-check
 3. Establish an evidence-backed baseline and correct the provisional score.
 4. Select the first low-risk vertical slice: discovery register + source/tool evaluation + auditable report.
 5. Build in an isolated branch, run tests, and report evidence before expanding scope.
+
+
+## 9. Dynamic fractal structure: sections, sub-sections, and cells
+
+The ten workstreams are top-level domains, not a fixed limit on the system's internal structure. Each workstream may expand into any number of sub-sections, capabilities, modules, agents, experiments, and execution cells as justified by discovered requirements.
+
+### Expansion principles
+
+- **No predetermined depth or cell-count ceiling:** the hierarchy may grow as needed; this does not authorize uncontrolled execution or resource use.
+- **Fractal decomposition:** each complex objective is decomposed into smaller, independently understandable and testable cells.
+- **Traceable identity:** every section and cell receives a stable unique identifier, parent identifier, version, status, and owner/responsible component.
+- **Cell contract:** record purpose, scope, inputs, outputs, dependencies, acceptance criteria, tests, evidence, risks, permissions, and rollback method.
+- **Dynamic lifecycle:** cells may be proposed, assessed, approved, built, tested, active, paused, superseded, or retired. Preserve history; do not silently erase evidence.
+- **No duplication or conflict:** before creating a cell, search the existing registry for equivalent capabilities, overlapping responsibility, and dependency conflicts.
+- **Evidence-linked progress:** cells contribute to the 0–100 score only when their defined acceptance criteria are met and evidence is recorded. Creating more cells does not increase the score.
+- **Bounded autonomy:** discovery and drafting may be automated; changes to protected repositories, external services, production systems, spending, data sharing, and publication remain subject to founder approval.
+- **Resource-aware expansion:** prioritize by expected value, risk, cost, dependencies, and available capacity. Detect runaway decomposition and require consolidation when useful.
+- **Cross-domain coordination:** a cell may declare dependencies across workstreams without merging their ownership, security boundaries, or repository responsibilities.
+
+### Minimum cell record
+
+Each cell record should include:
+1. Stable ID and parent ID.
+2. Name, objective, and rationale for creation.
+3. Workstream and capability tags.
+4. Inputs, outputs, dependencies, and interfaces.
+5. Implementation state and version.
+6. Acceptance criteria and test results.
+7. Evidence references and last-verified timestamp.
+8. Risk classification, permissions, and approval status.
+9. Resource estimate and priority.
+10. Rollback, supersession, or retirement plan.
+
+### Expansion gate
+
+Create a new sub-section or cell only when a documented need, missing capability, measurable improvement, or risk warrants it. Prefer reusing or extending an existing cell when responsibilities overlap. The hierarchy is conceptually open-ended but operationally governed, auditable, and reversible.
