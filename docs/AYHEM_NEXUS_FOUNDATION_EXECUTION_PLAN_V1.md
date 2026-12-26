@@ -124,3 +124,65 @@ Each cell record should include:
 ### Expansion gate
 
 Create a new sub-section or cell only when a documented need, missing capability, measurable improvement, or risk warrants it. Prefer reusing or extending an existing cell when responsibilities overlap. The hierarchy is conceptually open-ended but operationally governed, auditable, and reversible.
+
+## 10. Founder-directed reverse discovery, analysis, reconstruction, and evolution
+
+AYHEM NEXUS must support a governed **Reverse Discovery & Founder-Directed Engineering** capability. Its scope is not limited to software: a founder may submit an informational-executive dispatch describing or providing an object, material, substance, component, mechanism, product, process, digital artifact, or other subject, and specify the intended outcome.
+
+### 10.1 Subject-neutral discovery
+
+For each submitted subject, NEXUS should first identify what kind of thing it is and select an appropriate analysis path. Depending on the subject and available lawful capabilities, this may include:
+- digital/software: file and format inspection, dependency and architecture mapping, interface and behaviour analysis, protocol and data-flow analysis, and controlled testing;
+- mechanical/electronic: component identification, functional decomposition, circuit/mechanism analysis, material and manufacturing clues, and safe non-destructive inspection;
+- physical materials, metals, minerals, or unknown substances: observable properties, provenance, documented reference data, and, only where suitable instruments and qualified facilities are available, validated laboratory measurements such as compositional or structural analysis;
+- biological, chemical, or otherwise hazardous subjects: risk screening first; no handling, experimentation, synthesis, or testing without appropriate expertise, facilities, legal authority, and safety controls.
+
+NEXUS must not pretend it can identify an elemental composition, alloy, mineral, chemical formula, or hidden internal structure from an image or description alone. It must state the measurement method, instrument, calibration, sample limitations, confidence, and what remains unknown. If it lacks the required instrument or expertise, it must request suitable evidence or report the limitation.
+
+### 10.2 Reverse-analysis pipeline
+
+1. **Intake and authorization:** register the founder's dispatch, objective, scope, constraints, permitted methods, and approval boundaries.
+2. **Preservation and provenance:** assign a case ID; record source, date, version, chain of custody where relevant, supplied files/images/data, and preserve an untouched original.
+3. **Classification:** determine the subject domain and uncertainty; identify safety, privacy, legal, export-control, and intellectual-property concerns.
+4. **Decomposition:** identify constituent parts, layers, materials, interfaces, dependencies, functions, processes, and relationships to the extent supported by evidence.
+5. **Evidence extraction:** gather measurable properties and traceable observations; distinguish direct measurements from reference matches, inference, simulation, and hypotheses.
+6. **Reference matching:** compare extracted characteristics against trustworthy catalogues, standards, specifications, scientific literature, known designs, and approved reference samples; record match criteria and alternatives.
+7. **Reconstruction model:** produce a structured explanation of the subject's composition, architecture, operating principles, and limitations, with confidence per finding.
+8. **Founder decision:** present findings, gaps, risks, and options in an executive information dispatch; do not proceed to consequential construction or external action without the required approval.
+9. **Build by principle:** where authorized, create an independently developed implementation, prototype, model, or process that follows verified functional principles and the founder's stated requirements.
+10. **Adapt and evolve:** modify the proposed design according to the founder's instructions, preserving a traceable mapping from each instruction to a requirement, design decision, implementation, and test.
+11. **Validation:** compare the result with the reference using defined functional, dimensional, compositional, compatibility, safety, quality, and performance criteria as appropriate.
+12. **Report and retain:** deliver evidence, test results, deviations, confidence, unresolved questions, version history, and rollback or disposal instructions.
+
+### 10.3 Founder informational-executive dispatch
+
+The intake format is a structured **Founder Executive Information Dispatch (FEID)**. It may be supplied in natural language, files, photographs, measurements, diagrams, sample records, links, or a combination. NEXUS should normalize it into:
+- dispatch ID, date, founder authority, and subject identity or provisional label;
+- what is supplied and its source/provenance;
+- the founder's objective and desired end state;
+- required analysis: origin, components, material/composition, structure, operating principle, matching, or other specified dimensions;
+- reference target or comparison criteria, if known;
+- required degree of similarity and permitted scope of independent development;
+- constraints: budget, time, tools, environment, safety, privacy, ownership, and legal conditions;
+- permitted actions and actions requiring separate approval;
+- acceptance criteria and required evidence;
+- priority and delivery format.
+
+### 10.4 Similarity, originality, and rights safeguards
+
+"Build on the same pattern and content" means reproduce verified functional requirements, compatible interfaces, measurable properties, or general engineering principles to the extent lawful and technically justified. It does not authorize unauthorized copying of protected source code, confidential designs, trade secrets, patented claims, restricted data, security credentials, or proprietary material. NEXUS must flag potential rights conflicts, preserve attribution and provenance, and seek founder/legal review where necessary. It should prefer clean-room, independently authored implementations when appropriate.
+
+### 10.5 Evidence and acceptance
+
+Every case must distinguish:
+- **Observed/measured:** directly supplied or measured evidence.
+- **Source-confirmed:** supported by a cited authoritative reference.
+- **Inferred:** reasoned conclusion with method and confidence.
+- **Simulated:** model output, not a physical measurement.
+- **Unverified:** plausible but not yet established.
+
+A successful case requires a traceable intake, reproducible analysis where possible, justified reference matches, explicit uncertainty, founder-approved requirements, validation against acceptance criteria, and a final executive report. A resemblance claim alone is not proof of material identity, origin, composition, or functional equivalence.
+
+### 10.6 Safety and execution boundaries
+
+NEXUS may autonomously organize information, classify low-risk files, compare public references, draft analysis, and propose designs within approved permissions. Physical sampling, destructive testing, chemical/biological handling, high-energy experiments, procurement, external data transfer, deployment, spending, and changes to protected systems require suitable facilities and explicit authorization. Stop and escalate whenever the subject, method, or risk is uncertain.
